@@ -40,8 +40,8 @@
 | `resto`       | `integer` | 回覆的OP no編號      | 0 (is a thread OP), 1-???                  | `0`                                                              |                            |
 | `now`         | `string`  | Date and time   | YY\/MM\/DD(Day)HH:MM:SS.百分秒 (秒和百分秒目前還在實作中) | `16\/03\/31(五)19:19:00.00`                                       |                            |
 | `time`        | `integer` | UNIX timestamp  | UNIX timestamp + milliseconds              | `1344570123`                                                     | 注意overflow問題               |
-| `name`        | `string`  | Name            | text                                       | `moot`                                                           |                            |
-| `id`          | `string`  | ID              | text (8 characters)                        | `Admin`                                                          |                            |
+| `name`        | `string`  | Name            | text                                       | `Admin`                                                           |                            |
+| `id`          | `string`  | ID              | text (8 characters)                        | `mJznSJC6`                                                          |                            |
 | `sub`         | `string`  | Subject         | text                                       | `這是標題`                                                           |                            |
 | `com`         | `string`  | Comment         | text (includes escaped HTML)               | `這是回覆內容`                                                         |                            |
 | `ext`         | `string`  | File extension  | .jpg, .png, .gif, .webm                    | `.jpg`                                                           |                            |
