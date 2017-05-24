@@ -120,3 +120,6 @@ CREATE INDEX ON posts (imghash);
   - 改用uri? 例如 komica.org/00/123456
   - template class改用其他的
   - 把project分開，例如 nginx設定,admin,www,script 等
+  - 同一串(thread view的頁面)就不做分頁了
+    - 雖然說跑script大概300~500會是界線，但通常也很少有那麼長的串
+  - 多種首頁? 例如category, 正常futaba style, thread list(就table只列標題)
